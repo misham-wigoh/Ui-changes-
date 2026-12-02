@@ -1,0 +1,118 @@
+/* =============================================================================
+   AiMT — CRM lead form styling  (form: ppc-website-lead-form)
+   -----------------------------------------------------------------------------
+   The widget renders inside a SHADOW ROOT, so the landing page's own stylesheet
+   cannot reach these elements. There are exactly two ways in:
+     1. paste this file into the form's  Design -> Custom CSS  panel in the CRM
+        (the widget injects it into the shadow root at render time — no flash), or
+     2. the landing page copies it into the shadow root after render
+        (what index.html does, so the form is never unstyled if step 1 is skipped).
+   Both use this same file. Keep them in sync.
+
+   Matches the landing page: Schibsted Grotesk body, Martian Mono eyebrow labels,
+   underline inputs, violet gradient pill button.
+   ========================================================================== */
+
+.crm-form{
+  font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:#0b0b0d;
+  background:transparent !important;
+  border:0 !important;
+  padding:0 !important;
+  box-shadow:none !important;
+  margin:0 !important;
+}
+
+/* --- field rows ---------------------------------------------------------- */
+.crm-form .form-group{margin-bottom:22px}
+.crm-form .form-group:last-of-type{margin-bottom:8px}
+
+.crm-form label{
+  display:block;
+  font-family:"Martian Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  font-size:.68rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  font-weight:400;
+  color:#5f6067 !important;
+  margin-bottom:10px;
+}
+
+/* --- inputs: underline, not boxes ---------------------------------------- */
+.crm-form input.form-control,
+.crm-form .crm-form-field,
+.crm-form select.form-control,
+.crm-form textarea.form-control{
+  width:100%;
+  background:transparent !important;
+  border:0 !important;
+  border-bottom:1px solid rgba(11,11,13,.16) !important;
+  border-radius:0 !important;
+  padding:12px 0 !important;
+  font:inherit;
+  font-size:1rem;
+  color:#0b0b0d !important;
+  box-shadow:none !important;
+  transition:border-color .3s;
+  appearance:none;
+  -webkit-appearance:none;
+}
+.crm-form input.form-control:focus,
+.crm-form .crm-form-field:focus{
+  outline:none;
+  border-bottom-color:#6a3de5 !important;
+  box-shadow:none !important;
+}
+.crm-form input.form-control::placeholder{color:#9a9ba1}
+.crm-form input.form-control:-webkit-autofill{
+  -webkit-text-fill-color:#0b0b0d;
+  transition:background-color 9999s ease-out;
+}
+
+/* --- submit: violet gradient pill ---------------------------------------- */
+.crm-form .crm-form-button,
+.crm-form button[type=submit],
+.crm-form .btn-primary{
+  width:100%;
+  margin-top:10px;
+  background:linear-gradient(120deg,#6a3de5,#412ece) !important;
+  color:#fff !important;
+  border:0 !important;
+  border-radius:999px !important;
+  padding:16px 26px !important;
+  font-family:inherit;
+  font-size:1rem;
+  font-weight:600;
+  letter-spacing:-.01em;
+  cursor:pointer;
+  box-shadow:0 10px 40px -10px rgba(106,61,229,.7);
+  transition:transform .5s cubic-bezier(.22,1,.36,1),filter .3s;
+}
+.crm-form .crm-form-button:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.crm-form .crm-form-button:active{transform:translateY(0)}
+.crm-form .crm-form-button:focus-visible{outline:2px solid #6a3de5;outline-offset:3px}
+
+/* --- validation ---------------------------------------------------------- */
+.crm-form .has-error input.form-control,
+.crm-form .has-error .crm-form-field{border-bottom-color:#b3261e !important}
+.crm-form .help-block,
+.crm-form .error,
+.crm-form .invalid-feedback{
+  color:#b3261e;
+  font-size:.78rem;
+  line-height:1.5;
+  margin-top:6px;
+}
+
+/* --- success message (shown if the page's own thank-you panel is bypassed) - */
+.crm-form-success,
+.crm-form .form-success{
+  font-family:"Schibsted Grotesk",system-ui,sans-serif;
+  color:#0b0b0d;
+  font-size:1rem;
+}
+
+@media (prefers-reduced-motion:reduce){
+  .crm-form .crm-form-button{transition:none}
+  .crm-form .crm-form-button:hover{transform:none}
+}

@@ -1,0 +1,661 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Typography: two fonts only. The sans below for every heading and all body copy; the italic
+     serif (--font-hero-serif) for the accent word in headings. The Devanagari and Tamil faces
+     only step in for Hindi and Tamil text, which the Latin face has no glyphs for. */
+  --font-sans: var(--font-bricolage), var(--font-noto-devanagari), var(--font-noto-tamil), ui-sans-serif, system-ui, sans-serif;
+  --font-hero: var(--font-sans);
+  --font-hero-serif: var(--font-instrument-serif);
+}
+
+/* Brand palette. Every colour the home page uses lives here; use the utilities (bg-ink,
+   text-aqua, border-mist ...) in markup and var(--color-...) in inline styles. */
+@theme static {
+  /* Surfaces and text */
+  --color-ink: #0b1a3a;        /* primary navy: dark sections, headings, body text on light */
+  --color-ink-deep: #07142e;   /* deeper navy: panels, buttons' text on aqua */
+  --color-ink-night: #050d1e;  /* darkest navy: the spotlight panels' gutter */
+  --color-mist: #eef2f7;       /* light section background */
+
+  /* Accent */
+  --color-aqua: #22d3ee;       /* the action colour: buttons, highlights */
+  --color-aqua-soft: #67e8f9;  /* hover state and soft highlights */
+
+  /* Supporting shades used on cards and in the mock devices */
+  --color-ink-black: #0a0f1a;  /* text on light cards */
+  --color-ink-sky: #06213f;    /* text on the sky-blue card */
+  --color-aqua-pale: #a5eaff;  /* numerals and icons on dark panels */
+  --color-aqua-mist: #d9f9ff;
+  --color-aqua-ink: #0ea5c6;   /* aqua used as text or a tick on white */
+  --color-aqua-deep: #0b6f87;
+  --color-mint-ink: #04201a;   /* text on the mint tick */
+  --color-steel: #dfe7f1;      /* light grey-blue card surface */
+  --color-fog: #eef1f6;        /* list rows on white cards */
+  --color-mist-deep: #e9eef5;  /* the platform section's background */
+  --color-paper: #fcfdff;      /* near-white card */
+
+  /* Colours of the three window-control dots on the mock browser frame */
+  --color-window-close: #ff5f57;
+  --color-window-minimise: #febc2e;
+  --color-window-zoom: #28c840;
+
+  /* The hero's flowing lines (also read by the canvas, see HeroWaves) */
+  --color-wave-indigo: #6366f1;
+  --color-wave-cyan: #06b6d4;
+
+  /* WhatsApp's own green, for its floating button */
+  --color-whatsapp: #25d366;
+  --color-whatsapp-deep: #1ebe5d;
+
+  /* Glossy "marble" colours used for balls, dots and product marks */
+  --color-marble-sky: #7dd3fc;
+  --color-marble-amber: #fbbf24;
+  --color-marble-violet: #a78bfa;
+  --color-marble-rose: #f87171;
+  --color-marble-mint: #34d399;
+
+  /* Global icon badge & brand accent colours (used across Hero, HowItWorks, PlatformStack, BuildPanel, Contact) */
+  --color-brand-blue: #2563eb;
+  --color-brand-sky: #0ea5e9;
+  --color-brand-cyan: #06b6d4;
+  --color-brand-indigo: #4f46e5;
+  --color-brand-violet: #7c3aed;
+  --color-brand-amber: #f59e0b;
+  --color-brand-emerald: #10b981;
+  --color-brand-green: #22c55e;
+  --color-brand-rose: #f43f5e;
+
+  /* Brand blue scale: links, primary buttons, focus rings, icon tints and soft blue surfaces.
+     600 is the main brand blue (same as --color-brand-blue above). */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-300: #93c5fd;
+  --color-brand-400: #60a5fa;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-900: #1e3a8a;
+  --color-brand-cyan-pale: #ecfeff;
+  --color-brand-cyan-deep: #0891b2; /* second stop of the blue-to-cyan buttons and gradients */
+
+  /* Cool grey scale: borders, card surfaces and secondary text. 900 and 950 are the dark
+     panels (services cards, industries image overlays). */
+  --color-ui-50: #f8fafc;
+  --color-ui-100: #f1f5f9;
+  --color-ui-200: #e2e8f0;
+  --color-ui-300: #cbd5e1;
+  --color-ui-400: #94a3b8;
+  --color-ui-500: #64748b;
+  --color-ui-600: #475569;
+  --color-ui-700: #334155;
+  --color-ui-800: #1e293b;
+  --color-ui-900: #0f172a;
+  --color-ui-950: #020617;
+
+  /* Dark device and panel surfaces: the phone mock-ups, the dark platform card and the
+     night side of the globe. 950 is the darkest. */
+  --color-night-950: #05080f;
+  --color-night-900: #060b17;
+  --color-night-800: #0a1424;
+  --color-night-700: #0f1a2f;
+  --color-night-600: #12335c;
+  --color-night-500: #0f3d70;
+
+  /* Phone mock-ups */
+  --color-device-bezel: #111111;
+  --color-device-bezel-edge: #333333;
+  --color-device-light: #fafafa;       /* the light phone's screen */
+  --color-device-online: #18a058;      /* "Online" status dot and text */
+  --color-device-frame-from: #3a4258;  /* the dark phone's metal frame, top to bottom */
+  --color-device-frame-via: #151b2b;
+  --color-device-frame-to: #0a0e19;
+
+  /* The hero sky, and the sky-blue card in the platform section */
+  --color-sky-top: #9ccdf2;
+  --color-sky-bottom: #e4f2fc;
+  --color-sky-card-top: #2f6db0;
+  --color-sky-card-mid: #78b4e6;
+  --color-sky-card-bottom: #d7edfb;
+
+  /* The globe: night side (dark cards) and day side (light panels), centre to edge */
+  --color-globe-night-rim: #11487f;
+  --color-globe-night-mid: #082247;
+  --color-globe-night-deep: #050f22;
+  --color-globe-mint-1: #9be3bb;
+  --color-globe-mint-2: #bdeed3;
+  --color-globe-mint-3: #dbf7e7;
+  --color-globe-mint-4: #eefbf4;
+
+  /* The glossy orb in the FAQ, highlight to core */
+  --color-orb-sky: #38bdf8;
+  --color-orb-deep: #1e1b4b;
+
+  /* One-off accents */
+  --color-marble-pink: #f9a8d4;
+  --color-success-soft: #dcfce7;       /* "Synced" pill background */
+  --color-success-ink: #14532d;        /* and its text */
+  --color-brand-navy: #0b4a8f;
+  --color-brand-ocean: #0b6bb5;
+  --color-tone-amber-ink: #78350f;     /* text on the amber tag */
+
+  /* One tone per product / outcome: a strong colour for text and glow, and the two pastel
+     stops of the stage its animation sits on */
+  --color-tone-sky: #0284c7;
+  --color-tone-sky-from: #e0f2fe;
+  --color-tone-sky-to: #bae6fd;
+  --color-tone-blue: #2563eb;
+  --color-tone-blue-from: #dbeafe;
+  --color-tone-blue-to: #bfdbfe;
+  --color-tone-amber: #d97706;
+  --color-tone-amber-from: #fef3c7;
+  --color-tone-amber-to: #fde68a;
+  --color-tone-violet: #7c3aed;
+  --color-tone-violet-from: #ede9fe;
+  --color-tone-violet-to: #ddd6fe;
+  --color-tone-rose: #e11d48;
+  --color-tone-rose-from: #ffe4e6;
+  --color-tone-rose-to: #fecdd3;
+  --color-tone-teal: #0d9488;
+  --color-tone-teal-from: #ccfbf1;
+  --color-tone-teal-to: #99f6e4;
+}
+
+/* Code and similar elements default to the browser's monospace; keep them in the site's sans so
+   the site really does use two fonts. */
+code, kbd, samp, pre {
+  font-family: inherit;
+}
+
+/* Dark mode disabled to maintain light theme consistently */
+
+/* `clip` hides horizontal overflow like `hidden` but does not turn html/body into scroll
+   containers, which would stop `position: sticky` from pinning anywhere on the page.
+   Browsers without `clip` keep the `hidden` line. */
+html {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  /* The stack is built from next/font variables set on <body>, so it is applied through the
+     utility, which inlines it, rather than through a root-level variable */
+  @apply font-sans;
+  line-height: 1.6;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+* {
+  border-color: var(--color-ui-200);
+}
+
+.gradient-text {
+  color: var(--color-brand-600);
+}
+
+/* Responsive floating icons positioning */
+.floating-icon-0 { left: 60%; }
+.floating-icon-1 { left: 65%; }
+.floating-icon-2 { left: 70%; }
+.floating-icon-3 { left: 62%; }
+.floating-icon-4 { left: 68%; }
+.floating-icon-5 { left: 72%; }
+
+@media (min-width: 1024px) {
+  .floating-icon-0 { left: 70%; }
+  .floating-icon-1 { left: 75%; }
+  .floating-icon-2 { left: 80%; }
+  .floating-icon-3 { left: 72%; }
+  .floating-icon-4 { left: 78%; }
+  .floating-icon-5 { left: 82%; }
+}
+
+/* Performance optimizations */
+.will-change-transform {
+  will-change: transform;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* GPU acceleration hints */
+video,
+img {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* Optimize font rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* CSS-based animations for better performance */
+@keyframes float-slow {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.2) rotate(180deg);
+  }
+}
+
+@keyframes float-slower {
+  0%, 100% {
+    transform: scale(1.2) rotate(360deg);
+  }
+  50% {
+    transform: scale(1) rotate(180deg);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 20s linear infinite;
+}
+
+.animate-float-slower {
+  animation: float-slower 25s linear infinite;
+}
+
+/* ---- Home hero ---- */
+
+/* Headline lines slide up out of a mask (transform only, so LCP text is never hidden) */
+.hero-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+
+.hero-line-inner {
+  display: block;
+  animation: hero-line-rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-fade-up {
+  animation: hero-fade-up 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes hero-line-rise {
+  from { transform: translateY(110%); }
+  to   { transform: translateY(0); }
+}
+
+@keyframes hero-fade-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- Shutter scroll transition (ShutterStack) ----
+   One section pins while the next slides over it; the pinned one blurs and a shutter of bands
+   closes across it. Large screens with motion only: elsewhere the sections simply stack. */
+.shutter-stack {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+.shutter-overlay,
+.shutter-sentinel {
+  display: none;
+}
+
+/* The transition's progress, 0 to 1, is the `--shutter-p` variable, which a script updates where
+   scroll-driven animations are missing. Where they exist, the animations below replace it. */
+.shutter-band {
+  position: absolute;
+  inset-inline: 0;
+  transform-origin: top;
+  /* Each band closes over 55% of the progress, starting at its own delay (--d) */
+  transform: scaleY(clamp(0, calc((var(--shutter-p, 0) - var(--d, 0)) / 0.55), 1));
+}
+
+@keyframes shutter-band-close {
+  from { transform: scaleY(0); }
+  to   { transform: scaleY(1); }
+}
+
+@keyframes shutter-blur {
+  from { filter: blur(0px); }
+  to   { filter: blur(6px); }
+}
+
+@media (min-width: 1024px) and (min-height: 760px) and (prefers-reduced-motion: no-preference) {
+  .shutter-track {
+    position: relative;
+    min-height: calc(var(--shutter-from-h, 100svh) + 100svh);
+  }
+
+  /* Pins at the top, or, if taller than the screen, with its bottom edge on the screen's bottom */
+  .shutter-pin {
+    position: sticky;
+    top: min(0px, calc(100svh - var(--shutter-from-h, 100svh)));
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .shutter-from {
+    filter: blur(calc(min(var(--shutter-p, 0) / 0.8, 1) * 6px));
+    will-change: filter;
+  }
+
+  .shutter-band {
+    will-change: transform;
+  }
+
+  .shutter-overlay {
+    display: block;
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: min(100svh, 100%);
+    z-index: 3;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .shutter-incoming {
+    position: relative;
+    z-index: 2;
+    margin-top: -100svh;
+    box-shadow: 0 -24px 60px -12px rgba(7, 20, 46, 0.35);
+  }
+
+  .shutter-sentinel {
+    display: block;
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    height: 100svh;
+    pointer-events: none;
+  }
+
+  /* Scroll-driven version: the sentinel is one screen tall, so its "entry" range is exactly the
+     scroll distance from the top of `to` meeting the screen's bottom to meeting its top. */
+  @supports (animation-timeline: view()) and (timeline-scope: --shutter-progress) {
+    .shutter-stack {
+      timeline-scope: --shutter-progress;
+    }
+
+    .shutter-sentinel {
+      view-timeline: --shutter-progress block;
+    }
+
+    .shutter-from {
+      filter: none;
+      animation: shutter-blur linear both;
+      animation-timeline: --shutter-progress;
+      animation-range: entry 0% entry 80%;
+    }
+
+    .shutter-band {
+      animation: shutter-band-close ease-in-out both;
+      animation-timeline: --shutter-progress;
+      animation-range: entry calc(var(--d) * 100%) entry calc((var(--d) + 0.55) * 100%);
+    }
+  }
+}
+
+/* ---- Stacked layers (StackedLayers) ----
+   Each layer pins near the top and the next one slides over it; the covered layer shrinks and
+   darkens. Large screens with motion only: elsewhere the layers are a normal list. */
+@media (min-width: 1024px) and (min-height: 760px) and (prefers-reduced-motion: no-preference) {
+  .stack-layer {
+    position: sticky;
+    /* Below the floating header, or, for a layer taller than the screen, bottom edge on the screen's bottom */
+    top: min(5.5rem, calc(100svh - var(--layer-h, 100svh) - 1rem));
+  }
+
+  .stack-layer-inner {
+    transform: scale(var(--layer-scale, 1));
+    transform-origin: 50% 0;
+    filter: brightness(var(--layer-brightness, 1));
+    will-change: transform, filter;
+  }
+}
+
+/* How-it-works step timer: fills over the time the step stays active */
+@keyframes step-progress {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+.step-progress {
+  animation: step-progress var(--step-ms, 6000ms) linear forwards;
+  animation-play-state: var(--step-state, running);
+}
+
+/* No timer for reduced motion: the bar stays full and steps change only on click */
+@media (prefers-reduced-motion: reduce) {
+  .step-progress { animation: none; }
+}
+
+/* Content visibility for off-screen content */
+.lazy-content {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 500px;
+}
+
+/* Infinite marquee for client logo carousel */
+@keyframes marquee-scroll-left {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-scroll-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0%); }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll-left var(--marquee-speed, 32s) linear infinite;
+}
+
+.animate-marquee-right {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll-right var(--marquee-speed, 32s) linear infinite;
+}
+
+.pause-marquee:hover .animate-marquee-left,
+.pause-marquee:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right {
+    animation-play-state: paused;
+  }
+}
+
+/* The contact form is a third-party widget that lives in a shadow root. It exposes ::part hooks,
+   so this is the only way to bring it in line with the rest of the site. */
+.crm-form-host::part(form) {
+  padding: 8px 10px 4px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+}
+.crm-form-host::part(label) {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+.crm-form-host::part(input) {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--color-ink) 16%, white);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--color-ink);
+  font-family: inherit;
+  font-size: 15px;
+  box-shadow: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.crm-form-host::part(input)::placeholder {
+  color: color-mix(in srgb, var(--color-ink) 42%, white);
+}
+.crm-form-host::part(input):hover {
+  border-color: color-mix(in srgb, var(--color-ink) 32%, white);
+}
+.crm-form-host::part(input):focus {
+  border-color: var(--color-ink);
+  outline: 0;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-aqua) 30%, transparent);
+}
+.crm-form-host::part(submit-button) {
+  height: 48px;
+  padding: 0 28px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--color-ink);
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.crm-form-host::part(submit-button):hover {
+  background: var(--color-ink-deep);
+  transform: translateY(-1px);
+}
+.crm-form-host::part(submit-button):focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+/* ---- Blog article body (rendered from WordPress) ----
+   WordPress ships semantic HTML, so these element rules are enough. Inline styles that the
+   editor adds (callout boxes, colours) are intentionally left to win. */
+.wp-content {
+  color: color-mix(in srgb, var(--color-ink) 78%, transparent);
+  font-size: 1.0625rem;
+  line-height: 1.8;
+}
+
+.wp-content > * + * {
+  margin-top: 1.15rem;
+}
+
+.wp-content h2,
+.wp-content h3,
+.wp-content h4 {
+  margin-top: 2.5rem;
+  color: var(--color-ink);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.wp-content h2 { font-size: clamp(1.4rem, 2.4vw, 1.85rem); }
+.wp-content h3 { font-size: 1.3rem; }
+.wp-content h4 { font-size: 1.15rem; }
+
+.wp-content a {
+  color: var(--color-brand-600);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.wp-content a:hover { color: var(--color-brand-700); }
+
+.wp-content strong { color: var(--color-ink); font-weight: 600; }
+
+.wp-content ul,
+.wp-content ol {
+  padding-left: 1.4rem;
+}
+.wp-content ul { list-style: disc; }
+.wp-content ol { list-style: decimal; }
+.wp-content li + li { margin-top: 0.4rem; }
+
+.wp-content blockquote {
+  margin: 1.75rem 0;
+  padding: 1.25rem 1.5rem;
+  border-left: 4px solid var(--color-brand-600);
+  border-radius: 0 16px 16px 0;
+  background: var(--color-ui-50);
+  color: var(--color-ink);
+  font-style: italic;
+}
+
+.wp-content figure { margin: 1.75rem 0; }
+.wp-content img {
+  height: auto;
+  max-width: 100%;
+  margin-inline: auto;
+  border-radius: 18px;
+}
+.wp-content figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--color-ui-500);
+}
+
+.wp-content iframe,
+.wp-content video {
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 18px;
+}
+
+.wp-content hr {
+  margin: 2.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--color-ui-200);
+}
+
+.wp-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.wp-content th,
+.wp-content td {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--color-ui-200);
+  text-align: left;
+}
+.wp-content th { background: var(--color-ui-50); }
+
+.wp-content pre {
+  overflow-x: auto;
+  padding: 1rem 1.25rem;
+  border-radius: 14px;
+  background: var(--color-ui-950);
+  color: #fff;
+}
+.wp-content code {
+  padding: 0.15rem 0.4rem;
+  border-radius: 6px;
+  background: var(--color-ui-100);
+  font-size: 0.9em;
+}

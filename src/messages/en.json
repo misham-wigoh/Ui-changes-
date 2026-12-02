@@ -1,0 +1,886 @@
+{
+  "nav": {
+    "products": "Products",
+    "services": "Services",
+    "industries": "Industries",
+    "pricing": "Pricing",
+    "caseStudies": "Case Studies",
+    "contact": "Contact",
+    "help": "Help",
+    "callUs": "Call Us",
+    "login": "Login",
+    "dropdown": {
+      "localSeo": { "name": "Local SEO", "desc": "Business listing management and local SEO" },
+      "reviews":  { "name": "Reviews",  "desc": "AI-powered reputation management" },
+      "social":   { "name": "Social",   "desc": "Automated social media marketing" },
+      "emails":   { "name": "Emails",   "desc": "Email marketing and customer experience" },
+      "convos":   { "name": "Conversations", "desc": "AI chat and communication tools" },
+      "crm":      { "name": "CRM", "desc": "Customer relationship management" }
+    },
+    "servicesDropdown": {
+      "website": { "name": "Website Services", "desc": "Custom website development" },
+      "ai":      { "name": "AI Automation Services", "desc": "Intelligent business automation" },
+      "design":  { "name": "Creative Design Services", "desc": "Brand identity and graphic design" }
+    },
+    "aria": {
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    }
+  },
+  "hero": {
+    "badge": "Next-Generation AI Marketing Platform",
+    "mainHeading": {
+      "line1": "Stop Chasing Customers.",
+      "line2": "Let",
+      "ai": "AI",
+      "line3": "Bring Them to You."
+    },
+    "tagline": "AI-powered marketing for every local business.",
+    "subtitle": "Revolutionize your marketing strategy with our comprehensive suite of AI-powered solutions. From conversational AI to local SEO optimization, we help businesses scale and succeed in the digital age.",
+    "features": {
+      "aiPowered": "AI-Powered Solutions",
+      "provenResults": "Proven Results",
+      "expertSupport": "Expert Support"
+    },
+    "cta": {
+      "getStarted": "Get Started Today",
+      "signupFree": "Sign up to claim your free CRM"
+    },
+    "slides": {
+      "salon": "Salons & Spas",
+      "restaurants": "Restaurants & Food Services",
+      "restaurant": "Restaurants",
+      "realEstate": "Real Estate",
+      "healthcare": "Healthcare & Medical",
+      "events": "Event Management",
+      "retail": "Retail & E-commerce"
+    },
+    "uspElements": {
+      "ai24Chat": {
+        "title": "24/7 AI Chat",
+        "description": "Instant customer support"
+      },
+      "socialMarketing": {
+        "title": "Social Marketing",
+        "description": "AI-powered content creation"
+      },
+      "smartConversations": {
+        "title": "Smart Conversations",
+        "description": "Unified CRM"
+      },
+      "localSeo": {
+        "title": "Local SEO",
+        "description": "Dominate local search"
+      },
+      "reputationManager": {
+        "title": "Reputation Manager",
+        "description": "5-star online presence"
+      },
+      "emailMarketing": {
+        "title": "Email Marketing",
+        "description": "Automate email campaigns"
+      }
+    },
+    "floatingBadges": {
+      "aiPowered": "AI Powered",
+      "analytics": "Analytics"
+    }
+  },
+  "services": {
+    "title": "Complete digital services for",
+    "titleHighlight": "your business",
+    "cards": {
+      "website": {
+        "title": "Website Services",
+        "subtitle": "Fast, mobile-first and SEO-ready",
+        "description": "Professional web development with SEO optimization and mobile-first design"
+      },
+      "aiAutomation": {
+        "title": "AI Automation Services",
+        "subtitle": "Automate the busywork with AI",
+        "description": "Streamline operations with AI-powered automation and machine learning"
+      },
+      "creativeDesign": {
+        "title": "Creative Design Services",
+        "subtitle": "Brand identity and visuals",
+        "description": "Transform your brand with creative designs and visual identity solutions"
+      },
+      "aiProducts": {
+        "title": "AI Products",
+        "subtitle": "Six AI tools on one platform",
+        "description": "AI-powered marketing tools and automation solutions for business growth"
+      }
+    }
+  },
+  "meetAimt": {
+    "eyebrow": "Your AI marketing platform",
+    "lead": "Meet",
+    "intro": "AiMT answers your calls and chats, keeps your listings and reviews up to date, and drafts your posts and emails. It all runs from one customer record, so you can stop chasing customers.",
+    "trust": "Six AI tools, 100+ directories, one customer record.",
+    "phone": {
+      "greeting": "Good afternoon",
+      "title": "Today",
+      "live": "AiMT agent is on",
+      "liveValue": "24/7",
+      "liveNote": "Calls, chats and forms",
+      "week": "Leads this week",
+      "weekTotal": "48",
+      "ready": "Your Friday post is ready. Schedule it?",
+      "approve": "Schedule",
+      "edit": "Edit",
+      "handled": "Handled by AiMT",
+      "rows": {
+        "review": {
+          "title": "5-star review answered",
+          "meta": "Reviews",
+          "time": "2 min"
+        },
+        "lead": {
+          "title": "New lead booked a call",
+          "meta": "Conversations",
+          "time": "3 h"
+        },
+        "listings": {
+          "title": "Listings synced",
+          "meta": "Local SEO",
+          "time": "Today"
+        }
+      }
+    },
+    "cards": {
+      "call": {
+        "title": "Missed call texted back",
+        "sub": "Sarah booked Friday, 3 PM"
+      },
+      "post": {
+        "title": "Social post scheduled",
+        "sub": "Friday · Instagram, Facebook"
+      }
+    }
+  },
+  "products": {
+    "sectionTitle": "Our AI Products",
+    "heading": "Conversations, listings, reviews, social, email and CRM—",
+    "headingAccent": "all in one place",
+    "intro": "Meet the AI platform that brings your marketing, customer conversations and reputation together, built for local businesses.",
+    "items": {
+      "conversations": {
+        "title": "Conversations",
+        "subtitle": "24/7 AI Agent",
+        "description": "AI chatbots and voice assistants handle calls, book appointments, and qualify leads. Unified inbox for all channels."
+      },
+      "localSeo": {
+        "title": "Local SEO",
+        "subtitle": "Dominate Local Search",
+        "description": "Get listed on 100+ directories automatically. Optimize for local search and fix duplicate listings that hurt rankings."
+      },
+      "reviews": {
+        "title": "Reviews",
+        "subtitle": "AI-Powered Reputation",
+        "description": "Auto-respond to reviews with personalized messages. Monitor reputation across platforms and generate positive reviews."
+      },
+      "social": {
+        "title": "Social",
+        "subtitle": "AI Content Creation",
+        "description": "Create engaging content for all platforms with AI. Smart scheduling, hashtag optimization, and unified dashboard."
+      },
+      "emails": {
+        "title": "Emails",
+        "subtitle": "AI Email Builder",
+        "description": "Build campaigns with AI from a single prompt. Include SMS with 98% open rates and multi-step automation."
+      },
+      "crm": {
+        "title": "CRM",
+        "subtitle": "Smart Sales Pipeline",
+        "description": "Centralize customer data, track leads through sales pipeline with automation, and get performance analytics insights."
+      }
+    },
+    "badge": "AI",
+    "exploreProduct": "Explore {product}"
+  },
+  "outcomes": {
+    "title": "Outcomes that keep you growing",
+    "description": "Drive real business results with AI-powered marketing solutions that work around the clock to grow your business.",
+    "counter": "Outcomes",
+    "tabs": {
+      "found": {
+        "title": "Get found online",
+        "heading": "Rank higher and get found online",
+        "description": "Rank higher on search, improve Google ad performance, and maintain accurate business listings to drive a steady stream of customers to your digital storefront.",
+        "stats": {
+          "improvement": {
+            "label": "Average ranking improvement",
+            "value": "300%"
+          },
+          "visibility": {
+            "label": "Local search visibility",
+            "value": "85%"
+          },
+          "acquisition": {
+            "label": "Customer acquisition rate",
+            "value": "250%"
+          }
+        }
+      },
+      "reputation": {
+        "title": "Improve reputation",
+        "heading": "Build trust with 5-star reputation management",
+        "description": "Automatically collect positive reviews, respond to feedback professionally, and showcase your stellar reputation across all platforms to build customer trust.",
+        "stats": {
+          "response": {
+            "label": "Review response rate",
+            "value": "98%"
+          },
+          "rating": {
+            "label": "Average star rating",
+            "value": "4.8/5"
+          },
+          "volume": {
+            "label": "Review volume increase",
+            "value": "400%"
+          }
+        }
+      },
+      "connect": {
+        "title": "Connect digitally",
+        "heading": "Engage customers with AI-powered conversations",
+        "description": "Deploy intelligent chatbots that provide instant support, qualify leads, and convert visitors into customers 24/7 with natural, human-like interactions.",
+        "stats": {
+          "time": {
+            "label": "Response time",
+            "value": "<1 sec"
+          },
+          "qualification": {
+            "label": "Lead qualification rate",
+            "value": "75%"
+          },
+          "satisfaction": {
+            "label": "Customer satisfaction",
+            "value": "94%"
+          }
+        }
+      },
+      "experience": {
+        "title": "Enhance customer experience",
+        "heading": "Deliver exceptional customer experiences",
+        "description": "Create personalized customer journeys with AI-driven insights, automated follow-ups, and seamless multi-channel communication that delights at every touchpoint.",
+        "stats": {
+          "retention": {
+            "label": "Customer retention",
+            "value": "89%"
+          },
+          "score": {
+            "label": "Experience score",
+            "value": "9.2/10"
+          },
+          "efficiency": {
+            "label": "Automation efficiency",
+            "value": "95%"
+          }
+        }
+      }
+    }
+  },
+  "industries": {
+    "title": "Case studies that prove growth",
+    "description": "See how real businesses use AiMT to turn local search, automated bookings, and reputation into measurable revenue.",
+    "counter": "Case Studies",
+    "challengeLabel": "Challenge",
+    "solutionLabel": "Solution",
+    "resultsLabel": "Verified Outcomes",
+    "categories": {
+      "healthcare": {
+        "name": "Healthcare & Clinics",
+        "caseTitle": "Unifying 12 clinics under one automated patient reputation & booking flow",
+        "challenge": "Disconnected clinic listings and slow manual review replies made it hard for new patients to find and trust nearby branches.",
+        "solution": "Centralized directory sync, automated HIPAA-safe review responses, and 24/7 AI patient inquiry routing across all 12 locations.",
+        "testimonial": "Managing our hospital's digital presence was challenging before, but AiMT made everything so much easier. Now our patients can easily connect with us and appreciate our services.",
+        "author": "Dr. Riya Sharma",
+        "company": "Metropolitan Medical Center",
+        "stats": {
+          "reviews": "4.9/5 avg rating",
+          "locations": "12 clinics synced",
+          "patients": "10K+ patients reached"
+        }
+      },
+      "salons": {
+        "name": "Salons, Spas & Wellness",
+        "caseTitle": "Increasing weekly salon bookings by 180% with 24/7 AI scheduling",
+        "challenge": "Missed after-hours calls and manual DM replies meant high-intent clients booked elsewhere before staff could respond.",
+        "solution": "Deployed AiMT's AI chat booking assistant and automated post-visit review requests to capture every inquiry and build repeat visits.",
+        "testimonial": "AiMT's AI-powered booking system increased our salon bookings by 180%. Customers can now easily book appointments online and appreciate our services.",
+        "author": "Priya Patil",
+        "company": "Bliss Beauty Spa",
+        "stats": {
+          "reviews": "4.9/5 avg rating",
+          "bookings": "300+ weekly bookings",
+          "retention": "92% client retention"
+        }
+      },
+      "restaurants": {
+        "name": "Restaurants & Cafés",
+        "caseTitle": "Protecting 5-star ratings across 8 expanding bistro locations",
+        "challenge": "Rapid multi-city expansion created inconsistent local listings and delayed feedback loops during peak dining hours.",
+        "solution": "Automated Google & delivery-platform review monitoring with instant AI-drafted responses and unified location management.",
+        "testimonial": "During our restaurant chain's expansion, AiMT helped us maintain consistent 5-star ratings across all platforms. Customers now appreciate our food quality and service.",
+        "author": "Rajesh Kumar",
+        "company": "Artisan Bistro Chain",
+        "stats": {
+          "reviews": "4.8/5 avg rating",
+          "locations": "8 locations",
+          "orders": "1K+ daily orders"
+        }
+      },
+      "realestate": {
+        "name": "Real Estate & Property",
+        "caseTitle": "Driving 300% more qualified property leads via local SEO",
+        "challenge": "High-value property listings struggled to rank in local map packs against national portals.",
+        "solution": "Combined hyper-local SEO optimization, verified agent reputation profiles, and automated lead capture in one CRM.",
+        "testimonial": "AiMT's AI-powered local SEO and reputation management solutions increased our lead generation by 300%. Customers can now easily find our property listings.",
+        "author": "Amit Jain",
+        "company": "Premier Real Estate Group",
+        "stats": {
+          "reviews": "4.8/5 avg rating",
+          "listings": "500+ active listings",
+          "sales": "$50M+ sales volume"
+        }
+      },
+      "education": {
+        "name": "Education & Coaching",
+        "caseTitle": "Scaling student enrollment for 50+ online & hybrid courses",
+        "challenge": "Prospective students dropped off when course questions went unanswered outside admissions office hours.",
+        "solution": "Launched AI-driven course promotion campaigns paired with instant student inquiry qualification and automated follow-ups.",
+        "testimonial": "AiMT's AI-powered course promotion and student engagement tools transformed our online learning platform. Students can now easily access our courses.",
+        "author": "Dr. Anjali Mishra",
+        "company": "Global Learning Institute",
+        "stats": {
+          "reviews": "4.9/5 avg rating",
+          "students": "5K+ enrolled students",
+          "courses": "50+ active courses"
+        }
+      },
+      "retail": {
+        "name": "Retail & E-commerce",
+        "caseTitle": "Connecting 15 retail storefronts with unified customer engagement",
+        "challenge": "Store managers lacked visibility into customer reviews and repeat-buyer campaigns across regional branches.",
+        "solution": "Unified all 15 stores in AiMT's CRM with automated review collection and omnichannel customer follow-up.",
+        "testimonial": "Managing our multi-location retail chain's online reputation and customer engagement has become much easier. Customers now appreciate our product quality.",
+        "author": "Suman Singh",
+        "company": "TrendMart Retail",
+        "stats": {
+          "reviews": "4.7/5 avg rating",
+          "stores": "15 storefronts",
+          "sales": "$5M+ annual revenue"
+        }
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Trusted by Growing Businesses",
+    "subtitle": "See how clinics, salons, restaurants, and multi-location teams use AiMT to automate growth with confidence.",
+    "prev": "Previous story",
+    "next": "Next story"
+  },
+  "clients": {
+    "title": "Our Clients",
+    "subtitle": "We have worked with renowned names. From healthcare, salons, and dining to real estate and retail, we partner with clients from all backgrounds to drive measurable growth."
+  },
+  "platform": {
+    "eyebrow": "The AiMT platform · one connected stack",
+    "heading": "Every channel your customers use, finally working together.",
+    "intro": "Listings, reviews, social, email, conversations and CRM share one customer record, so every campaign starts from the same facts.",
+    "stack": {
+      "label": "One customer record",
+      "title": "One customer. Every channel.",
+      "desc": "Every call, review, message and email lands in one record, so your team and your AI agent always know the full story.",
+      "layers": {
+        "listings": "Listings",
+        "reviews": "Reviews",
+        "leads": "Leads"
+      },
+      "chips": "Calls · Chats · Forms"
+    },
+    "directories": {
+      "value": "100",
+      "desc": "Business directories, listed and kept in sync for you."
+    },
+    "always": {
+      "title": "Always on",
+      "desc": "AI chat and voice agents answer, book and qualify leads around the clock."
+    },
+    "automation": {
+      "title": "Work that runs itself",
+      "desc": "Replies, posts and follow-ups go out the moment something happens.",
+      "items": {
+        "item1": {
+          "title": "5-star review answered",
+          "meta": "Reviews · 1 h ago"
+        },
+        "item2": {
+          "title": "New lead booked a call",
+          "meta": "Conversations · 3 h ago"
+        },
+        "item3": {
+          "title": "Missed call texted back",
+          "meta": "Conversations · 2 min ago"
+        }
+      }
+    }
+  },
+  "spotlight": {
+    "chat": {
+      "title": "Meet customers right in the chat",
+      "desc": "AI agents answer questions, qualify leads and book appointments on your website and messaging channels, day and night.",
+      "cta": "Explore Conversations",
+      "alt": "Example chat: a customer asks for a slot today and the AI agent books it.",
+      "agent": "AiMT Assistant",
+      "online": "Online",
+      "input": "Type a message",
+      "replies": "Replies instantly",
+      "reviews": "248 reviews",
+      "today": "Today",
+      "greeting": "Welcome to Sunrise Salon! Ask me anything or book in seconds.",
+      "chipBook": "Book a slot",
+      "chipPrices": "Prices",
+      "chipHours": "Opening hours",
+      "service": "Haircut & style · 45 min",
+      "addCal": "Add to calendar",
+      "msg1": "Hi! Do you have a slot today?",
+      "msg2": "Hi there! 5:30 PM is open. Shall I book it?",
+      "msg3": "Yes, please",
+      "booked": "You're booked",
+      "bookedWhen": "Today · 5:30 PM",
+      "channels": {
+        "web": "Web chat",
+        "voice": "Voice",
+        "messages": "Messages"
+      }
+    },
+    "reach": {
+      "title": "Grow beyond your neighbourhood",
+      "subtitle": "Be found everywhere",
+      "desc": "AiMT lists your business across 100 directories and keeps every listing in sync, in the languages your customers speak.",
+      "business": "Sunrise Salon",
+      "category": "Salon & Spa",
+      "open": "Open now",
+      "listTitle": "Where you show up",
+      "synced": "Synced",
+      "items": {
+        "search": "Search",
+        "maps": "Maps",
+        "reviews": "Reviews",
+        "social": "Social",
+        "directories": "Directories",
+        "voice": "Voice assistants"
+      }
+    },
+    "build": {
+      "title": "One platform to build your growth on",
+      "lead": "One customer record",
+      "statTools": "AI tools",
+      "statDirectories": "Directories",
+      "quote": "Every call, chat, form, review and email lands in one customer record, so your team and your AI agent always see the full story.",
+      "recordName": "Sample customer",
+      "tagLead": "Lead",
+      "tagReviewer": "Reviewer",
+      "activity": "Activity",
+      "syncedTools": "Synced across 6 tools"
+    }
+  },
+  "howItWorks": {
+    "title": "From setup to",
+    "titleHighlight": "steady growth.",
+    "intro": "Connect your channels once, let AI agents handle the busywork, and see every lead, review and message land in one place.",
+    "windowTitle": "AiMT · Your workspace",
+    "steps": {
+      "connect": {
+        "title": "Connect",
+        "desc": "Link your website, listings, social profiles, email and phone in a few clicks. AiMT keeps them in sync.",
+        "status": "6 channels connected"
+      },
+      "automate": {
+        "title": "Automate",
+        "desc": "AI chat and voice agents answer, reply and post for you, around the clock.",
+        "status": "AI agents at work"
+      },
+      "grow": {
+        "title": "Grow",
+        "desc": "Every call, review and lead lands in one customer record, so you always know what is working.",
+        "status": "One customer record, always current"
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked",
+    "titleHighlight": "Questions",
+    "subtitle": "Everything you need to know about AiMT",
+    "items": {
+      "what": {
+        "question": "What does AiMT do for my business?",
+        "answer": "AiMT puts the marketing tools a local business needs on one AI-powered platform: conversations, business listings, reviews, social media, email and a CRM. They share one customer record, so every campaign starts from the same facts."
+      },
+      "industries": {
+        "question": "Which industries do you work with?",
+        "answer": "We build for local businesses, including salons and spas, restaurants and food services, real estate, healthcare and medical, event management, and retail and e-commerce."
+      },
+      "crm": {
+        "question": "Do I really get a free CRM?",
+        "answer": "Yes. Sign up and claim your free CRM. Every call, chat, form, review and email lands in one customer record, so your team and your AI agent always see the full story."
+      },
+      "privacy": {
+        "question": "Is my customers' data private?",
+        "answer": "Customer information is confidential and access is limited to authorized users. Healthcare information is handled under our HIPAA notice, and our Privacy Policy explains the rest."
+      },
+      "start": {
+        "question": "How do I get started?",
+        "answer": "Book a free consultation. Tell us about your marketing goals and we'll show you which tools fit. You can also call us or message us on WhatsApp."
+      }
+    },
+    "side": {
+      "title": "Still have questions?",
+      "desc": "Talk to our team. We'll walk you through the platform and answer anything we haven't covered.",
+      "cta": "Contact Us"
+    }
+  },
+  "productsPage": {
+    "hero": {
+      "title": "Our AI-Powered Products",
+      "description": "Discover our comprehensive suite of AI-powered marketing tools designed to help your business grow, engage customers, and dominate your market."
+    },
+    "items": {
+      "listings": {
+        "title": "Local SEO",
+        "subtitle": "Build Presence",
+        "description": "Maximize your local visibility with comprehensive business listing management and local SEO optimization.",
+        "features": ["100+ Directory Listings", "Local SEO Optimization", "Real-time Monitoring", "Duplicate Detection"]
+      },
+      "reviews": {
+        "title": "Reviews",
+        "subtitle": "Manage Reputation",
+        "description": "Transform your online presence with AI-powered reputation management and review monitoring.",
+        "features": ["AI-Powered Responses", "Multi-Platform Monitoring", "Review Generation", "Sentiment Analysis"]
+      },
+      "social": {
+        "title": "Social",
+        "subtitle": "Elevate Brand",
+        "description": "Streamline your social media marketing with AI-driven content creation and engagement tracking.",
+        "features": ["Content Automation", "Multi-Platform Posting", "Engagement Analytics", "Brand Consistency"]
+      },
+      "emails": {
+        "title": "Emails",
+        "subtitle": "Improve Customer Experience",
+        "description": "Gather valuable customer insights and feedback to enhance your service delivery and satisfaction.",
+        "features": ["Email Campaigns", "Customer Surveys", "Feedback Analytics", "Response Automation"]
+      },
+      "conversations": {
+        "title": "Conversations",
+        "subtitle": "Accelerate Growth",
+        "description": "Make data-driven decisions with comprehensive analytics and business intelligence tools.",
+        "features": ["AI Chatbots", "Call Tracking", "Lead Qualification", "Conversation Analytics"]
+      },
+      "crm": {
+        "title": "CRM",
+        "subtitle": "Outperform Competition",
+        "description": "Stay ahead of your competition with advanced market analysis and competitive intelligence.",
+        "features": ["Contact Management", "Sales Pipeline", "Task Automation", "Performance Tracking"]
+      }
+    },
+    "cta": {
+      "title": "Ready to transform your marketing?",
+      "description": "Start your journey with our AI-powered marketing suite and see the difference intelligent automation can make for your business."
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "title": "Complete Digital Services for Your Business",
+      "description": "From websites to AI automation and creative design, we provide comprehensive digital solutions that help your business thrive in the modern world."
+    },
+    "sectionTitle": "Our Service Categories",
+    "sectionDescription": "Explore our comprehensive range of digital services designed to accelerate your business growth and digital transformation.",
+    "categories": {
+      "website": {
+        "title": "Website Services",
+        "subtitle": "Professional Web Development",
+        "description": "Build stunning, responsive websites that drive results and grow your business online.",
+        "features": ["Custom Development", "SEO Optimization", "Mobile-First Design", "Performance Optimization"],
+        "projects": "500+"
+      },
+      "aiAutomation": {
+        "title": "AI Automation Services",
+        "subtitle": "Intelligent Business Automation",
+        "description": "Streamline operations with AI-powered automation that reduces costs and scales your business.",
+        "features": ["AI Chatbots", "Process Automation", "Machine Learning", "Predictive Analytics"],
+        "projects": "200+"
+      },
+      "creativeDesign": {
+        "title": "Creative Design Services",
+        "subtitle": "Brand Identity & Visual Design",
+        "description": "Transform your brand with creative designs that captivate audiences and communicate your message.",
+        "features": ["Brand Identity", "UI/UX Design", "Graphic Design", "Motion Graphics"],
+        "projects": "550+"
+      }
+    },
+    "whyChoose": {
+      "title": "Why Choose Our Services?",
+      "description": "We combine technical expertise with creative excellence to deliver solutions that drive real business results and exceed expectations.",
+      "benefits": [
+        "End-to-end project management",
+        "Dedicated account manager",
+        "Agile development methodology",
+        "Quality assurance testing",
+        "Post-launch support & maintenance",
+        "Scalable solutions for growth"
+      ]
+    },
+    "cta": {
+      "title": "Ready to Transform Your Business?",
+      "description": "Let's discuss your project and create digital solutions that drive growth, engage customers, and deliver exceptional results."
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "title": "Revolutionizing Marketing with",
+      "titleHighlight": "AI Intelligence",
+      "description": "We're on a mission to empower every business with intelligent marketing automation. Our AI-powered platform helps companies of all sizes achieve unprecedented growth through data-driven marketing strategies."
+    },
+    "stats": {
+      "businessesServed": {
+        "number": "25,000+",
+        "label": "Businesses Served"
+      },
+      "roiIncrease": {
+        "number": "500%",
+        "label": "Average ROI Increase"
+      },
+      "aiModels": {
+        "number": "50+",
+        "label": "AI Models Deployed"
+      },
+      "uptime": {
+        "number": "99.9%",
+        "label": "Platform Uptime"
+      }
+    },
+    "story": {
+      "title": "Our Story",
+      "paragraph1": "Founded in 2020, AI Marketing Technology emerged from a simple observation: small and medium businesses were being left behind in the digital transformation. While enterprise companies had access to sophisticated marketing tools and data scientists, local businesses struggled with outdated, manual processes.",
+      "paragraph2": "Our founders, veterans from Google AI and Tesla, decided to change this. They built an AI-powered platform that democratizes advanced marketing automation, making it accessible and affordable for businesses of all sizes.",
+      "trustedBy": "Trusted by 25,000+ businesses worldwide",
+      "innovationTitle": "Innovation in Action",
+      "innovationDescription": "Transforming marketing with AI since 2020"
+    },
+    "values": {
+      "title": "Our Values",
+      "description": "These core principles guide everything we do and shape how we build products, serve customers, and grow as a team.",
+      "list": {
+        "missionDriven": {
+          "title": "Mission-Driven",
+          "description": "We're committed to helping local businesses thrive in the digital age through innovative AI-powered marketing solutions."
+        },
+        "innovationFirst": {
+          "title": "Innovation First",
+          "description": "We constantly push the boundaries of what's possible with AI and automation to deliver cutting-edge marketing tools."
+        },
+        "customerSuccess": {
+          "title": "Customer Success",
+          "description": "Your success is our success. We're dedicated to providing exceptional support and results that drive real business growth."
+        },
+        "globalImpact": {
+          "title": "Global Impact",
+          "description": "From local businesses to enterprise clients, we're making marketing more intelligent and effective worldwide."
+        }
+      }
+    },
+    "team": {
+      "title": "Meet Our Team",
+      "description": "We're a diverse team of engineers, marketers, and AI researchers united by our passion for helping businesses succeed.",
+      "members": {
+        "sarahJohnson": {
+          "name": "Sarah Johnson",
+          "role": "CEO & Founder",
+          "description": "Former Google AI researcher with 15+ years in marketing technology and artificial intelligence."
+        },
+        "michaelChen": {
+          "name": "Michael Chen",
+          "role": "CTO",
+          "description": "Ex-Tesla engineer specializing in machine learning and scalable AI infrastructure."
+        },
+        "emilyRodriguez": {
+          "name": "Emily Rodriguez",
+          "role": "Head of Marketing",
+          "description": "Marketing strategist who's helped 1000+ businesses achieve breakthrough growth."
+        },
+        "davidKim": {
+          "name": "David Kim",
+          "role": "Head of Product",
+          "description": "Product visionary with expertise in user experience and AI-driven automation."
+        }
+      }
+    },
+    "journey": {
+      "title": "Our Journey",
+      "description": "From startup to industry leader - here's how we've grown and evolved.",
+      "milestones": {
+        "2020": {
+          "title": "Company Founded",
+          "description": "Started with a vision to democratize AI marketing tools"
+        },
+        "2021": {
+          "title": "First AI Product",
+          "description": "Launched our revolutionary local SEO automation platform"
+        },
+        "2022": {
+          "title": "10,000 Customers",
+          "description": "Reached our first major milestone in customer growth"
+        },
+        "2023": {
+          "title": "Series A Funding",
+          "description": "Secured $15M to accelerate AI research and development"
+        },
+        "2024": {
+          "title": "Global Expansion",
+          "description": "Expanded to serve businesses in 50+ countries worldwide"
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to join our success story?",
+      "description": "Discover how AI Marketing Technology can transform your business with intelligent automation and data-driven insights."
+    }
+  },
+  "contact": {
+    "badge": "Get In Touch",
+    "title": "Ready to",
+    "titleHighlight": "Transform",
+    "titleEnd": "Your Marketing?",
+    "description": "Let's discuss how our AI-powered solutions can accelerate your business growth. Get started with a free consultation today.",
+    "formTitle": "Start Your AI Journey Today",
+    "form": {
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "company": "Company",
+      "phone": "Phone Number",
+      "serviceOfInterest": "Service of Interest",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your marketing goals and how we can help...",
+      "selectService": "Select a service",
+      "submit": "Send Message",
+      "sending": "Sending…",
+      "success": "Message Sent!",
+      "errorVerification": "Please complete the security verification.",
+      "errorSubmit": "Failed to submit form. Please try again."
+    },
+    "services": [
+      "General Enquiry",
+      "AI Web Chat",
+      "ConversationsAI",
+      "CampaignsPro",
+      "Local SEO Pro",
+      "RepMan",
+      "Social Marketing",
+      "Custom Solution"
+    ],
+    "infoTitle": "Get In Touch With Our Team",
+    "infoDescription": "Our AI marketing experts are ready to help you transform your business. Reach out through any of the channels below for immediate assistance.",
+    "contactInfo": {
+      "email": {
+        "title": "Email Us",
+        "content": "contact@wigoh.ai",
+        "description": "Get in touch via email"
+      },
+      "landline": {
+        "title": "Call Us",
+        "content": "044 461 87281",
+        "description": "Landline - Speak with our experts"
+      },
+      "mobile": {
+        "title": "Mobile",
+        "content": "9677331991",
+        "description": "Mobile - Quick assistance"
+      },
+      "address": {
+        "title": "Visit Us",
+        "content": "2/6, Rajagopal Street, Kadaperi, Tambaram West, 600045",
+        "description": "Our headquarters"
+      },
+      "hours": {
+        "title": "Business Hours",
+        "content": "24/7 Support",
+        "description": "We're always here to help"
+      }
+    },
+    "consultation": {
+      "title": "Schedule a Free Consultation",
+      "description": "Book a 30-minute strategy session with our AI marketing experts. We'll analyze your current setup and show you how to achieve 300% ROI.",
+      "cta": "Book Free Consultation"
+    }
+  },
+  "footer": {
+    "company": {
+      "title": "Company",
+      "about": "About Us",
+      "careers": "Careers",
+      "contact": "Contact"
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "products": "Our Products",
+      "services": "Services",
+      "pricing": "Pricing",
+      "hipaaNotice": "HIPAA Notice"
+    },
+    "solutions": {
+      "title": "Our Solutions",
+      "aiConversations": "AI Conversations",
+      "smartCrm": "Smart CRM",
+      "localSeo": "Local SEO",
+      "reputationManagement": "Reputation Management",
+      "socialMarketing": "Social Marketing"
+    },
+    "features": {
+      "aiPowered": "AI-Powered Solutions",
+      "enterpriseSecurity": "Enterprise Security",
+      "globalReach": "Global Reach"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "eula": "License Agreement",
+      "dataDeletion": "Data Deletion",
+      "hipaa": "HIPAA Notice"
+    },
+    "hipaaNotice": "This system contains confidential healthcare information protected under HIPAA. Access is limited to authorized users. All activity is monitored and recorded.",
+    "copyright": "Made with ❤️ for growing businesses",
+    "helpDocs": "Help Documentation",
+    "clientDashboard": "Client Dashboard",
+    "rights": "All rights reserved",
+    "description": "Advanced AI-Powered Marketing Solutions for Modern Businesses"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "tryAgain": "Try Again",
+    "close": "Close",
+    "open": "Open",
+    "next": "Next",
+    "previous": "Previous",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "readMore": "Read More",
+    "ai": "AI"
+  },
+  "metadata": {
+    "title": "AI Marketing Technology - Advanced AI-Powered Marketing Solutions",
+    "description": "Transform your business with cutting-edge AI marketing solutions. From conversational AI to local SEO, we provide comprehensive digital marketing tools for modern businesses.",
+    "keywords": "AI marketing, conversational AI, local SEO, reputation management, social marketing, digital marketing solutions"
+  }
+}

@@ -1,0 +1,910 @@
+{
+  "nav": {
+    "products": "Produkte",
+    "services": "Dienstleistungen",
+    "industries": "Branchen",
+    "pricing": "Preise",
+    "caseStudies": "Fallstudien",
+    "contact": "Kontakt",
+    "help": "Hilfe",
+    "callUs": "Rufen Sie uns an",
+    "login": "Anmelden",
+    "dropdown": {
+      "localSeo": {
+        "name": "Lokales SEO",
+        "desc": "Verwaltung von Unternehmenseinträgen und lokales SEO"
+      },
+      "reviews": {
+        "name": "Bewertungen",
+        "desc": "KI-gestützte Reputationsverwaltung"
+      },
+      "social": {
+        "name": "Social Media",
+        "desc": "Automatisiertes Social-Media-Marketing"
+      },
+      "emails": {
+        "name": "E-Mails",
+        "desc": "E-Mail-Marketing und Kundenerlebnis"
+      },
+      "convos": {
+        "name": "Konversationen",
+        "desc": "KI-Chat und Kommunikationstools"
+      },
+      "crm": {
+        "name": "CRM",
+        "desc": "Kundenbeziehungsmanagement"
+      }
+    },
+    "servicesDropdown": {
+      "website": {
+        "name": "Website-Dienste",
+        "desc": "Individuelle Website-Entwicklung"
+      },
+      "ai": {
+        "name": "KI-Automatisierungsdienste",
+        "desc": "Intelligente Geschäftsautomatisierung"
+      },
+      "design": {
+        "name": "Kreative Design-Dienste",
+        "desc": "Markenidentität und Grafikdesign"
+      }
+    },
+    "aria": {
+      "openMenu": "Menü öffnen",
+      "closeMenu": "Menü schließen"
+    }
+  },
+  "hero": {
+    "badge": "KI-Marketing-Plattform der nächsten Generation",
+    "mainHeading": {
+      "line1": "Hören Sie auf, Kunden zu jagen.",
+      "line2": "Lassen Sie",
+      "ai": "KI",
+      "line3": "sie zu Ihnen bringen."
+    },
+    "tagline": "KI-gestütztes Marketing für jedes lokale Unternehmen.",
+    "subtitle": "Revolutionieren Sie Ihre Marketingstrategie mit unserer umfassenden Suite KI-gestützter Lösungen. Von Konversations-KI bis hin zur lokalen SEO-Optimierung helfen wir Unternehmen, im digitalen Zeitalter zu wachsen und erfolgreich zu sein.",
+    "features": {
+      "aiPowered": "KI-gestützte Lösungen",
+      "provenResults": "Bewährte Ergebnisse",
+      "expertSupport": "Expertenunterstützung"
+    },
+    "cta": {
+      "getStarted": "Jetzt starten",
+      "signupFree": "Registrieren Sie sich für Ihr kostenloses CRM"
+    },
+    "slides": {
+      "salon": "Salons & Spas",
+      "restaurants": "Restaurants & Gastronomie",
+      "restaurant": "Restaurants",
+      "realEstate": "Immobilien",
+      "healthcare": "Gesundheitswesen",
+      "events": "Eventmanagement",
+      "retail": "Einzelhandel & E-Commerce"
+    },
+    "uspElements": {
+      "ai24Chat": {
+        "title": "24/7 KI-Chat",
+        "description": "Sofortiger Kundensupport"
+      },
+      "socialMarketing": {
+        "title": "Social Marketing",
+        "description": "KI-gestützte Content-Erstellung"
+      },
+      "smartConversations": {
+        "title": "Intelligente Konversationen",
+        "description": "Vereinheitlichtes CRM"
+      },
+      "localSeo": {
+        "title": "Lokales SEO",
+        "description": "Dominieren Sie die lokale Suche"
+      },
+      "reputationManager": {
+        "title": "Reputationsmanager",
+        "description": "5-Sterne-Online-Präsenz"
+      },
+      "emailMarketing": {
+        "title": "E-Mail-Marketing",
+        "description": "E-Mail-Kampagnen automatisieren"
+      }
+    },
+    "floatingBadges": {
+      "aiPowered": "KI-gestützt",
+      "analytics": "Analytik"
+    }
+  },
+  "services": {
+    "title": "Komplette digitale Dienstleistungen für",
+    "titleHighlight": "Ihr Unternehmen",
+    "cards": {
+      "website": {
+        "title": "Website-Dienste",
+        "subtitle": "Schnell, mobil-first und SEO-bereit",
+        "description": "Professionelle Webentwicklung mit SEO-Optimierung und Mobile-First-Design"
+      },
+      "aiAutomation": {
+        "title": "KI-Automatisierungsdienste",
+        "subtitle": "Routineaufgaben mit KI automatisieren",
+        "description": "Optimieren Sie Abläufe mit KI-gestützter Automatisierung und maschinellem Lernen"
+      },
+      "creativeDesign": {
+        "title": "Kreative Design-Dienste",
+        "subtitle": "Markenidentität und Visuals",
+        "description": "Verwandeln Sie Ihre Marke mit kreativen Designs und visuellen Identitätslösungen"
+      },
+      "aiProducts": {
+        "title": "KI-Produkte",
+        "subtitle": "Sechs KI-Tools auf einer Plattform",
+        "description": "KI-gestützte Marketing-Tools und Automatisierungslösungen für Geschäftswachstum"
+      }
+    }
+  },
+  "meetAimt": {
+    "eyebrow": "Ihre KI-Marketingplattform",
+    "lead": "Das ist",
+    "intro": "AiMT beantwortet Ihre Anrufe und Chats, hält Einträge und Bewertungen aktuell und entwirft Ihre Beiträge und E-Mails. Alles läuft über einen Kundendatensatz, damit Sie Kunden nicht mehr hinterherlaufen müssen.",
+    "trust": "Sechs KI-Tools, über 100 Verzeichnisse, ein Kundendatensatz.",
+    "phone": {
+      "greeting": "Guten Tag",
+      "title": "Heute",
+      "live": "AiMT-Agent ist aktiv",
+      "liveValue": "24/7",
+      "liveNote": "Anrufe, Chats und Formulare",
+      "week": "Leads diese Woche",
+      "weekTotal": "48",
+      "ready": "Ihr Beitrag für Freitag ist fertig. Einplanen?",
+      "approve": "Einplanen",
+      "edit": "Bearbeiten",
+      "handled": "Von AiMT erledigt",
+      "rows": {
+        "review": {
+          "title": "5-Sterne-Bewertung beantwortet",
+          "meta": "Bewertungen",
+          "time": "2 Min."
+        },
+        "lead": {
+          "title": "Neuer Lead hat Anruf gebucht",
+          "meta": "Gespräche",
+          "time": "3 Std."
+        },
+        "listings": {
+          "title": "Einträge synchronisiert",
+          "meta": "Lokales SEO",
+          "time": "Heute"
+        }
+      }
+    },
+    "cards": {
+      "call": {
+        "title": "Verpassten Anruf per SMS beantwortet",
+        "sub": "Sarah hat Freitag, 15 Uhr gebucht"
+      },
+      "post": {
+        "title": "Social-Post eingeplant",
+        "sub": "Freitag · Instagram, Facebook"
+      }
+    }
+  },
+  "products": {
+    "sectionTitle": "Unsere KI-Produkte",
+    "heading": "Gespräche, Einträge, Bewertungen, Social, E-Mail und CRM—",
+    "headingAccent": "alles an einem Ort",
+    "intro": "Lernen Sie die KI-Plattform kennen, die Marketing, Kundengespräche und Reputation lokaler Unternehmen an einem Ort vereint.",
+    "items": {
+      "conversations": {
+        "title": "Konversationen",
+        "subtitle": "24/7 KI-Agent",
+        "description": "KI-Chatbots und Sprachassistenten bearbeiten Anrufe, buchen Termine und qualifizieren Leads. Einheitlicher Posteingang für alle Kanäle."
+      },
+      "localSeo": {
+        "title": "Lokales SEO",
+        "subtitle": "Dominieren Sie die lokale Suche",
+        "description": "Lassen Sie sich automatisch in über 100 Verzeichnissen listen. Optimieren Sie für die lokale Suche und beheben Sie doppelte Einträge, die das Ranking beeinträchtigen."
+      },
+      "reviews": {
+        "title": "Bewertungen",
+        "subtitle": "KI-gestützte Reputation",
+        "description": "Automatische Antworten auf Bewertungen mit personalisierten Nachrichten. Überwachen Sie die Reputation auf allen Plattformen und generieren Sie positive Bewertungen."
+      },
+      "social": {
+        "title": "Social Media",
+        "subtitle": "KI-Content-Erstellung",
+        "description": "Erstellen Sie ansprechende Inhalte für alle Plattformen mit KI. Intelligente Planung, Hashtag-Optimierung und einheitliches Dashboard."
+      },
+      "emails": {
+        "title": "E-Mails",
+        "subtitle": "KI-E-Mail-Builder",
+        "description": "Erstellen Sie Kampagnen mit KI aus einer einzigen Eingabeaufforderung. Integrieren Sie SMS mit 98% Öffnungsraten und mehrstufiger Automatisierung."
+      },
+      "crm": {
+        "title": "CRM",
+        "subtitle": "Intelligente Vertriebspipeline",
+        "description": "Zentralisieren Sie Kundendaten, verfolgen Sie Leads durch die Vertriebspipeline mit Automatisierung und erhalten Sie Einblicke in die Leistungsanalyse."
+      }
+    },
+    "badge": "KI",
+    "exploreProduct": "{product} entdecken"
+  },
+  "outcomes": {
+    "title": "Ergebnisse, die Sie wachsen lassen",
+    "description": "Erzielen Sie echte Geschäftsergebnisse mit KI-gestützten Marketing-Lösungen, die rund um die Uhr arbeiten, um Ihr Unternehmen zu vergrößern.",
+    "counter": "Ergebnisse",
+    "tabs": {
+      "found": {
+        "title": "Online gefunden werden",
+        "heading": "Besser ranken und online gefunden werden",
+        "description": "Ranken Sie höher in Suchmaschinen, verbessern Sie die Google Ads-Leistung und pflegen Sie genaue Unternehmenseinträge, um einen stetigen Strom von Kunden zu Ihrer digitalen Präsenz zu führen.",
+        "stats": {
+          "improvement": {
+            "label": "Durchschnittliche Ranking-Verbesserung",
+            "value": "300%"
+          },
+          "visibility": {
+            "label": "Lokale Such-Sichtbarkeit",
+            "value": "85%"
+          },
+          "acquisition": {
+            "label": "Kundenakquisitionsrate",
+            "value": "250%"
+          }
+        }
+      },
+      "reputation": {
+        "title": "Reputation verbessern",
+        "heading": "Vertrauen aufbauen mit 5-Sterne-Reputationsmanagement",
+        "description": "Sammeln Sie automatisch positive Bewertungen, antworten Sie professionell auf Feedback und präsentieren Sie Ihre hervorragende Reputation auf allen Plattformen, um Kundenvertrauen aufzubauen.",
+        "stats": {
+          "response": {
+            "label": "Bewertungsantwortrate",
+            "value": "98%"
+          },
+          "rating": {
+            "label": "Durchschnittliche Sternebewertung",
+            "value": "4.8/5"
+          },
+          "volume": {
+            "label": "Bewertungsvolumen-Steigerung",
+            "value": "400%"
+          }
+        }
+      },
+      "connect": {
+        "title": "Digital verbinden",
+        "heading": "Kunden mit KI-gestützten Konversationen einbinden",
+        "description": "Setzen Sie intelligente Chatbots ein, die sofortige Unterstützung bieten, Leads qualifizieren und Besucher 24/7 mit natürlichen, menschenähnlichen Interaktionen in Kunden verwandeln.",
+        "stats": {
+          "time": {
+            "label": "Antwortzeit",
+            "value": "<1 Sek."
+          },
+          "qualification": {
+            "label": "Lead-Qualifizierungsrate",
+            "value": "75%"
+          },
+          "satisfaction": {
+            "label": "Kundenzufriedenheit",
+            "value": "94%"
+          }
+        }
+      },
+      "experience": {
+        "title": "Kundenerlebnis verbessern",
+        "heading": "Außergewöhnliche Kundenerlebnisse liefern",
+        "description": "Erstellen Sie personalisierte Kundenreisen mit KI-gesteuerten Einblicken, automatisierten Follow-ups und nahtloser Multi-Channel-Kommunikation, die an jedem Berührungspunkt begeistert.",
+        "stats": {
+          "retention": {
+            "label": "Kundenbindung",
+            "value": "89%"
+          },
+          "score": {
+            "label": "Erlebnis-Score",
+            "value": "9.2/10"
+          },
+          "efficiency": {
+            "label": "Automatisierungseffizienz",
+            "value": "95%"
+          }
+        }
+      }
+    }
+  },
+  "industries": {
+    "title": "Fallstudien mit messbarem Wachstum",
+    "description": "Erfahren Sie, wie echte Unternehmen mit AiMT lokale Suche, automatische Buchungen und Bewertungen in messbaren Umsatz verwandeln.",
+    "counter": "Fallstudien",
+    "challengeLabel": "Herausforderung",
+    "solutionLabel": "Lösung",
+    "resultsLabel": "Ergebnisse",
+    "categories": {
+      "healthcare": {
+        "name": "Gesundheitswesen & Kliniken",
+        "caseTitle": "12 Kliniken in einem automatisierten Patienten- und Bewertungs-Workflow vereint",
+        "challenge": "Uneinheitliche Brancheneinträge und langsame manuelle Antworten erschwerten es neuen Patienten, Standorte zu finden.",
+        "solution": "Zentrale Verzeichnissynchronisation, automatisierte Bewertungsantworten und 24/7-KI-Patientenrouting an 12 Standorten.",
+        "testimonial": "Die Verwaltung der digitalen Präsenz unseres Krankenhauses war vorher eine Herausforderung, aber AiMT hat alles viel einfacher gemacht. Jetzt können unsere Patienten leicht mit uns in Kontakt treten und schätzen unsere Dienste.",
+        "author": "Dr. Riya Sharma",
+        "company": "Metropolitan Medical Center",
+        "stats": {
+          "reviews": "4.9/5 Bewertung",
+          "locations": "12 Standorte",
+          "patients": "10.000+ Patienten"
+        }
+      },
+      "salons": {
+        "name": "Salons, Spas & Wellness",
+        "caseTitle": "180 % mehr Salonbuchungen durch 24/7-KI-Terminplanung",
+        "challenge": "Verpasste Anrufe außerhalb der Geschäftszeiten führten dazu, dass interessierte Kunden woanders buchten.",
+        "solution": "Einsatz des AiMT-KI-Buchungsassistenten und automatischer Bewertungsanfragen nach jedem Besuch.",
+        "testimonial": "AiMTs KI-gestütztes Buchungssystem steigerte unsere Salonbuchungen um 180%. Kunden können jetzt einfach online Termine buchen und schätzen unsere Dienste.",
+        "author": "Priya Patil",
+        "company": "Bliss Beauty Spa",
+        "stats": {
+          "reviews": "4.9/5 Bewertung",
+          "bookings": "300+ wöchentlich",
+          "retention": "92% Bindung"
+        }
+      },
+      "restaurants": {
+        "name": "Restaurants & Cafés",
+        "caseTitle": "Konstante 5-Sterne-Bewertungen an 8 wachsenden Bistro-Standorten",
+        "challenge": "Schnelles Wachstum führte zu inkonsistenten Einträgen und verzögertem Feedback zu Stoßzeiten.",
+        "solution": "Automatisiertes Bewertungsmonitoring über alle Plattformen mit sofortigen KI-Antwortvorschlägen.",
+        "testimonial": "Während der Expansion unserer Restaurantkette half uns AiMT, konsistente 5-Sterne-Bewertungen auf allen Plattformen aufrechtzuerhalten. Kunden schätzen jetzt unsere Essensqualität und unseren Service.",
+        "author": "Rajesh Kumar",
+        "company": "Artisan Bistro Chain",
+        "stats": {
+          "reviews": "4.8/5 Bewertung",
+          "locations": "8 Standorte",
+          "orders": "1.000+ Bestellungen/Tag"
+        }
+      },
+      "realestate": {
+        "name": "Immobilien & Eigentum",
+        "caseTitle": "300 % mehr qualifizierte Immobilien-Leads durch lokales SEO",
+        "challenge": "Hochwertige Immobilienangebote konnten in lokalen Suchergebnissen kaum mit großen Portalen mithalten.",
+        "solution": "Kombination aus lokalem SEO, verifizierten Maklerbewertungen und automatischer Lead-Erfassung im CRM.",
+        "testimonial": "AiMTs KI-gestützte lokale SEO- und Reputationsmanagement-Lösungen steigerten unsere Lead-Generierung um 300%. Kunden können jetzt einfach unsere Immobilienangebote finden.",
+        "author": "Amit Jain",
+        "company": "Premier Real Estate Group",
+        "stats": {
+          "reviews": "4.8/5 Bewertung",
+          "listings": "500+ Angebote",
+          "sales": "$50M+ Volumen"
+        }
+      },
+      "education": {
+        "name": "Bildung & Coaching",
+        "caseTitle": "Skalierung der Einschreibungen für über 50 Online- und Hybrid-Kurse",
+        "challenge": "Studieninteressierte brachen ab, wenn Fragen außerhalb der Bürozeiten unbeantwortet blieben.",
+        "solution": "KI-gestützte Kurskampagnen kombiniert mit sofortiger Beantwortung von Anfragen und Follow-ups.",
+        "testimonial": "AiMTs KI-gestützte Kurswerbung und Studenten-Engagement-Tools verwandelten unsere Online-Lernplattform. Studenten können jetzt einfach auf unsere Kurse zugreifen.",
+        "author": "Dr. Anjali Mishra",
+        "company": "Global Learning Institute",
+        "stats": {
+          "reviews": "4.9/5 Bewertung",
+          "students": "5.000+ Studenten",
+          "courses": "50+ Kurse"
+        }
+      },
+      "retail": {
+        "name": "Einzelhandel & E-Commerce",
+        "caseTitle": "Vernetzung von 15 Einzelhandelsfilialen mit einheitlicher Kundenbindung",
+        "challenge": "Filialleitungen hatten keinen zentralen Überblick über Bewertungen und Stammkundenkampagnen.",
+        "solution": "Alle 15 Filialen in einem AiMT-CRM mit automatischer Bewertungseinholung und Omnichannel-Follow-up vereint.",
+        "testimonial": "Die Verwaltung der Online-Reputation und des Kundenengagements unserer Multi-Standort-Einzelhandelskette ist viel einfacher geworden. Kunden schätzen jetzt unsere Produktqualität.",
+        "author": "Suman Singh",
+        "company": "TrendMart Retail",
+        "stats": {
+          "reviews": "4.7/5 Bewertung",
+          "stores": "15 Geschäfte",
+          "sales": "$5M+ Umsatz"
+        }
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Vertraut von wachsenden Unternehmen",
+    "subtitle": "Erfahren Sie, wie Kliniken, Salons, Restaurants und Teams mit mehreren Standorten AiMT für automatisiertes Wachstum nutzen.",
+    "prev": "Vorherige Story",
+    "next": "Nächste Story"
+  },
+  "clients": {
+    "title": "Unsere Kunden",
+    "subtitle": "Wir arbeiten mit renommierten Unternehmen zusammen – von Gesundheitswesen und Gastronomie bis hin zu Immobilien und Einzelhandel."
+  },
+  "platform": {
+    "eyebrow": "Die AiMT-Plattform · ein vernetzter Stack",
+    "heading": "Jeder Kanal Ihrer Kunden, endlich im Zusammenspiel.",
+    "intro": "Einträge, Bewertungen, Social, E-Mail, Gespräche und CRM teilen sich einen Kundendatensatz, damit jede Kampagne auf denselben Fakten beginnt.",
+    "stack": {
+      "label": "Ein Kundendatensatz",
+      "title": "Ein Kunde. Jeder Kanal.",
+      "desc": "Jeder Anruf, jede Bewertung, Nachricht und E-Mail landet in einem Datensatz, damit Ihr Team und Ihr KI-Agent immer die ganze Geschichte kennen.",
+      "layers": {
+        "listings": "Einträge",
+        "reviews": "Bewertungen",
+        "leads": "Leads"
+      },
+      "chips": "Anrufe · Chats · Formulare"
+    },
+    "directories": {
+      "value": "100",
+      "desc": "Branchenverzeichnisse, für Sie eingetragen und synchron gehalten."
+    },
+    "always": {
+      "title": "Immer aktiv",
+      "desc": "KI-Chat- und Sprachagenten antworten, buchen und qualifizieren Leads rund um die Uhr."
+    },
+    "automation": {
+      "title": "Arbeit, die sich selbst erledigt",
+      "desc": "Antworten, Beiträge und Nachfassaktionen gehen raus, sobald etwas passiert.",
+      "items": {
+        "item1": {
+          "title": "5-Sterne-Bewertung beantwortet",
+          "meta": "Bewertungen · vor 1 Std."
+        },
+        "item2": {
+          "title": "Neuer Lead hat Anruf gebucht",
+          "meta": "Gespräche · vor 3 Std."
+        },
+        "item3": {
+          "title": "Verpasster Anruf per SMS beantwortet",
+          "meta": "Gespräche · vor 2 Min."
+        }
+      }
+    }
+  },
+  "spotlight": {
+    "chat": {
+      "title": "Treffen Sie Kunden direkt im Chat",
+      "desc": "KI-Agenten beantworten Fragen, qualifizieren Leads und buchen Termine auf Ihrer Website und in Messaging-Kanälen, Tag und Nacht.",
+      "cta": "Konversationen entdecken",
+      "alt": "Beispiel-Chat: Ein Kunde fragt nach einem Termin heute und der KI-Agent bucht ihn.",
+      "agent": "AiMT Assistent",
+      "online": "Online",
+      "input": "Nachricht eingeben",
+      "replies": "Antwortet sofort",
+      "reviews": "248 Bewertungen",
+      "today": "Heute",
+      "greeting": "Willkommen bei Sunrise Salon! Fragen Sie mich alles oder buchen Sie in Sekunden.",
+      "chipBook": "Termin buchen",
+      "chipPrices": "Preise",
+      "chipHours": "Öffnungszeiten",
+      "service": "Haarschnitt & Styling · 45 Min.",
+      "addCal": "Zum Kalender",
+      "msg1": "Hallo! Haben Sie heute einen Termin frei?",
+      "msg2": "Hallo! Um 17:30 Uhr ist noch etwas frei. Soll ich buchen?",
+      "msg3": "Ja, bitte",
+      "booked": "Termin gebucht",
+      "bookedWhen": "Heute · 17:30 Uhr",
+      "channels": {
+        "web": "Web-Chat",
+        "voice": "Sprache",
+        "messages": "Nachrichten"
+      }
+    },
+    "reach": {
+      "title": "Wachsen Sie über Ihre Nachbarschaft hinaus",
+      "subtitle": "Überall gefunden werden",
+      "desc": "AiMT listet Ihr Unternehmen in 100 Verzeichnissen und hält jeden Eintrag synchron, in den Sprachen Ihrer Kunden.",
+      "business": "Sunrise Salon",
+      "category": "Salon & Spa",
+      "open": "Jetzt geöffnet",
+      "listTitle": "Wo Sie auftauchen",
+      "synced": "Synchron",
+      "items": {
+        "search": "Suche",
+        "maps": "Karten",
+        "reviews": "Bewertungen",
+        "social": "Social Media",
+        "directories": "Verzeichnisse",
+        "voice": "Sprachassistenten"
+      }
+    },
+    "build": {
+      "title": "Eine Plattform, auf der Ihr Wachstum entsteht",
+      "lead": "Ein Kundendatensatz",
+      "statTools": "KI-Tools",
+      "statDirectories": "Verzeichnisse",
+      "quote": "Jeder Anruf, Chat, jedes Formular, jede Bewertung und E-Mail landet in einem Kundendatensatz, sodass Ihr Team und Ihr KI-Agent immer die ganze Geschichte sehen.",
+      "recordName": "Beispielkunde",
+      "tagLead": "Lead",
+      "tagReviewer": "Rezensent",
+      "activity": "Aktivität",
+      "syncedTools": "In 6 Tools synchron"
+    }
+  },
+  "howItWorks": {
+    "title": "Von der Einrichtung zu",
+    "titleHighlight": "stetigem Wachstum.",
+    "intro": "Verbinden Sie Ihre Kanäle einmal, lassen Sie KI-Agenten die Routinearbeit erledigen und sehen Sie jeden Lead, jede Bewertung und Nachricht an einem Ort.",
+    "windowTitle": "AiMT · Ihr Arbeitsbereich",
+    "steps": {
+      "connect": {
+        "title": "Verbinden",
+        "desc": "Verknüpfen Sie Website, Verzeichnisse, Social-Profile, E-Mail und Telefon in wenigen Klicks. AiMT hält alles synchron.",
+        "status": "6 Kanäle verbunden"
+      },
+      "automate": {
+        "title": "Automatisieren",
+        "desc": "KI-Chat- und Sprachagenten antworten, reagieren und posten für Sie, rund um die Uhr.",
+        "status": "KI-Agenten im Einsatz"
+      },
+      "grow": {
+        "title": "Wachsen",
+        "desc": "Jeder Anruf, jede Bewertung und jeder Lead landet in einem Kundendatensatz, damit Sie immer wissen, was funktioniert.",
+        "status": "Ein Kundendatensatz, stets aktuell"
+      }
+    }
+  },
+  "faq": {
+    "title": "Häufig gestellte",
+    "titleHighlight": "Fragen",
+    "subtitle": "Alles, was Sie über AiMT wissen müssen",
+    "items": {
+      "what": {
+        "question": "Was macht AiMT für mein Unternehmen?",
+        "answer": "AiMT bündelt die Marketing-Tools, die ein lokales Unternehmen braucht, auf einer KI-Plattform: Konversationen, Branchenverzeichnisse, Bewertungen, Social Media, E-Mail und ein CRM. Alle teilen sich einen Kundendatensatz, sodass jede Kampagne auf denselben Fakten aufbaut."
+      },
+      "industries": {
+        "question": "Mit welchen Branchen arbeiten Sie zusammen?",
+        "answer": "Wir entwickeln für lokale Unternehmen, darunter Salons und Spas, Restaurants und Gastronomie, Immobilien, Gesundheitswesen und Medizin, Eventmanagement sowie Einzelhandel und E-Commerce."
+      },
+      "crm": {
+        "question": "Bekomme ich wirklich ein kostenloses CRM?",
+        "answer": "Ja. Registrieren Sie sich und sichern Sie sich Ihr kostenloses CRM. Jeder Anruf, Chat, jedes Formular, jede Bewertung und E-Mail landet in einem Kundendatensatz, sodass Ihr Team und Ihr KI-Agent immer die ganze Geschichte kennen."
+      },
+      "privacy": {
+        "question": "Sind die Daten meiner Kunden privat?",
+        "answer": "Kundendaten sind vertraulich, der Zugriff ist auf autorisierte Nutzer beschränkt. Gesundheitsdaten werden gemäß unserem HIPAA-Hinweis behandelt, alles Weitere erklärt unsere Datenschutzerklärung."
+      },
+      "start": {
+        "question": "Wie fange ich an?",
+        "answer": "Buchen Sie eine kostenlose Beratung. Erzählen Sie uns von Ihren Marketingzielen, und wir zeigen Ihnen, welche Tools passen. Sie können uns auch anrufen oder per WhatsApp schreiben."
+      }
+    },
+    "side": {
+      "title": "Noch Fragen?",
+      "desc": "Sprechen Sie mit unserem Team. Wir führen Sie durch die Plattform und beantworten alles, was hier offen geblieben ist.",
+      "cta": "Kontakt aufnehmen"
+    }
+  },
+  "productsPage": {
+    "hero": {
+      "title": "Unsere KI-gestützten Produkte",
+      "description": "Entdecken Sie unsere umfassende Suite KI-gestützter Marketing-Tools, die entwickelt wurden, um Ihr Geschäft wachsen zu lassen, Kunden zu binden und Ihren Markt zu dominieren."
+    },
+    "items": {
+      "listings": {
+        "title": "Lokales SEO",
+        "subtitle": "Präsenz aufbauen",
+        "description": "Maximieren Sie Ihre lokale Sichtbarkeit mit umfassendem Unternehmenseintragungsmanagement und lokaler SEO-Optimierung.",
+        "features": ["100+ Verzeichniseinträge", "Lokale SEO-Optimierung", "Echtzeit-Überwachung", "Duplikat-Erkennung"]
+      },
+      "reviews": {
+        "title": "Bewertungen",
+        "subtitle": "Reputation verwalten",
+        "description": "Transformieren Sie Ihre Online-Präsenz mit KI-gestützter Reputationsverwaltung und Bewertungsüberwachung.",
+        "features": ["KI-gestützte Antworten", "Multi-Plattform-Überwachung", "Bewertungsgenerierung", "Stimmungsanalyse"]
+      },
+      "social": {
+        "title": "Social Media",
+        "subtitle": "Marke stärken",
+        "description": "Optimieren Sie Ihr Social-Media-Marketing mit KI-gesteuerter Content-Erstellung und Engagement-Tracking.",
+        "features": ["Content-Automatisierung", "Multi-Plattform-Posting", "Engagement-Analytik", "Markenkonsistenz"]
+      },
+      "emails": {
+        "title": "E-Mails",
+        "subtitle": "Kundenerlebnis verbessern",
+        "description": "Sammeln Sie wertvolle Kundeneinblicke und Feedback, um Ihre Servicebereitstellung und Zufriedenheit zu verbessern.",
+        "features": ["E-Mail-Kampagnen", "Kundenumfragen", "Feedback-Analytik", "Antwort-Automatisierung"]
+      },
+      "conversations": {
+        "title": "Konversationen",
+        "subtitle": "Wachstum beschleunigen",
+        "description": "Treffen Sie datengesteuerte Entscheidungen mit umfassenden Analyse- und Business-Intelligence-Tools.",
+        "features": ["KI-Chatbots", "Anrufverfolgung", "Lead-Qualifizierung", "Konversations-Analytik"]
+      },
+      "crm": {
+        "title": "CRM",
+        "subtitle": "Konkurrenz übertreffen",
+        "description": "Bleiben Sie Ihrer Konkurrenz voraus mit erweiterten Marktanalysen und Wettbewerbsinformationen.",
+        "features": ["Kontaktmanagement", "Vertriebspipeline", "Aufgabenautomatisierung", "Leistungsverfolgung"]
+      }
+    },
+    "cta": {
+      "title": "Bereit, Ihr Marketing zu transformieren?",
+      "description": "Beginnen Sie Ihre Reise mit unserer KI-gestützten Marketing-Suite und erleben Sie, welchen Unterschied intelligente Automatisierung für Ihr Unternehmen machen kann."
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "title": "Komplette digitale Dienstleistungen für Ihr Unternehmen",
+      "description": "Von Websites über KI-Automatisierung bis hin zu kreativem Design bieten wir umfassende digitale Lösungen, die Ihrem Unternehmen helfen, in der modernen Welt zu gedeihen."
+    },
+    "sectionTitle": "Unsere Dienstleistungskategorien",
+    "sectionDescription": "Erkunden Sie unser umfassendes Angebot an digitalen Dienstleistungen, die entwickelt wurden, um Ihr Geschäftswachstum und Ihre digitale Transformation zu beschleunigen.",
+    "categories": {
+      "website": {
+        "title": "Website-Dienste",
+        "subtitle": "Professionelle Web-Entwicklung",
+        "description": "Erstellen Sie atemberaubende, responsive Websites, die Ergebnisse liefern und Ihr Geschäft online wachsen lassen.",
+        "features": ["Individuelle Entwicklung", "SEO-Optimierung", "Mobile-First-Design", "Leistungsoptimierung"],
+        "projects": "500+"
+      },
+      "aiAutomation": {
+        "title": "KI-Automatisierungsdienste",
+        "subtitle": "Intelligente Geschäftsautomatisierung",
+        "description": "Optimieren Sie Abläufe mit KI-gestützter Automatisierung, die Kosten reduziert und Ihr Geschäft skaliert.",
+        "features": ["KI-Chatbots", "Prozessautomatisierung", "Maschinelles Lernen", "Prädiktive Analytik"],
+        "projects": "200+"
+      },
+      "creativeDesign": {
+        "title": "Kreative Design-Dienste",
+        "subtitle": "Markenidentität & visuelles Design",
+        "description": "Transformieren Sie Ihre Marke mit kreativen Designs, die Ihr Publikum fesseln und Ihre Botschaft kommunizieren.",
+        "features": ["Markenidentität", "UI/UX-Design", "Grafikdesign", "Motion Graphics"],
+        "projects": "550+"
+      }
+    },
+    "whyChoose": {
+      "title": "Warum unsere Dienstleistungen wählen?",
+      "description": "Wir kombinieren technisches Fachwissen mit kreativer Exzellenz, um Lösungen zu liefern, die echte Geschäftsergebnisse erzielen und Erwartungen übertreffen.",
+      "benefits": [
+        "End-to-End-Projektmanagement",
+        "Dedizierter Account Manager",
+        "Agile Entwicklungsmethodik",
+        "Qualitätssicherungstests",
+        "Support und Wartung nach dem Start",
+        "Skalierbare Lösungen für Wachstum"
+      ]
+    },
+    "cta": {
+      "title": "Bereit, Ihr Unternehmen zu transformieren?",
+      "description": "Lassen Sie uns Ihr Projekt besprechen und digitale Lösungen schaffen, die Wachstum fördern, Kunden binden und außergewöhnliche Ergebnisse liefern."
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "title": "Marketing revolutionieren mit",
+      "titleHighlight": "KI-Intelligenz",
+      "description": "Wir haben uns zur Aufgabe gemacht, jedes Unternehmen mit intelligenter Marketing-Automatisierung zu stärken. Unsere KI-gestützte Plattform hilft Unternehmen jeder Größe, mit datengesteuerten Marketingstrategien beispielloses Wachstum zu erzielen."
+    },
+    "stats": {
+      "businessesServed": {
+        "number": "25.000+",
+        "label": "Betreute Unternehmen"
+      },
+      "roiIncrease": {
+        "number": "500%",
+        "label": "Durchschnittliche ROI-Steigerung"
+      },
+      "aiModels": {
+        "number": "50+",
+        "label": "Eingesetzte KI-Modelle"
+      },
+      "uptime": {
+        "number": "99,9%",
+        "label": "Plattform-Verfügbarkeit"
+      }
+    },
+    "story": {
+      "title": "Unsere Geschichte",
+      "paragraph1": "2020 gegründet, entstand AI Marketing Technology aus einer einfachen Beobachtung: Kleine und mittlere Unternehmen wurden bei der digitalen Transformation zurückgelassen. Während Großunternehmen Zugang zu ausgeklügelten Marketing-Tools und Data Scientists hatten, kämpften lokale Unternehmen mit veralteten, manuellen Prozessen.",
+      "paragraph2": "Unsere Gründer, Veteranen von Google AI und Tesla, beschlossen, dies zu ändern. Sie bauten eine KI-gestützte Plattform, die fortgeschrittene Marketing-Automatisierung demokratisiert und sie für Unternehmen jeder Größe zugänglich und erschwinglich macht.",
+      "trustedBy": "Vertraut von über 25.000 Unternehmen weltweit",
+      "innovationTitle": "Innovation in Aktion",
+      "innovationDescription": "Marketing mit KI transformieren seit 2020"
+    },
+    "values": {
+      "title": "Unsere Werte",
+      "description": "Diese Kernprinzipien leiten alles, was wir tun, und prägen, wie wir Produkte entwickeln, Kunden bedienen und als Team wachsen.",
+      "list": {
+        "missionDriven": {
+          "title": "Missionsgetrieben",
+          "description": "Wir sind verpflichtet, lokalen Unternehmen zu helfen, im digitalen Zeitalter durch innovative KI-gestützte Marketinglösungen erfolgreich zu sein."
+        },
+        "innovationFirst": {
+          "title": "Innovation zuerst",
+          "description": "Wir verschieben ständig die Grenzen des Möglichen mit KI und Automatisierung, um hochmoderne Marketing-Tools zu liefern."
+        },
+        "customerSuccess": {
+          "title": "Kundenerfolg",
+          "description": "Ihr Erfolg ist unser Erfolg. Wir sind bestrebt, außergewöhnlichen Support und Ergebnisse zu bieten, die echtes Geschäftswachstum fördern."
+        },
+        "globalImpact": {
+          "title": "Globale Wirkung",
+          "description": "Von lokalen Unternehmen bis hin zu Unternehmenskunden machen wir Marketing weltweit intelligenter und effektiver."
+        }
+      }
+    },
+    "team": {
+      "title": "Lernen Sie unser Team kennen",
+      "description": "Wir sind ein vielfältiges Team aus Ingenieuren, Marketingexperten und KI-Forschern, vereint durch unsere Leidenschaft, Unternehmen zum Erfolg zu verhelfen.",
+      "members": {
+        "sarahJohnson": {
+          "name": "Sarah Johnson",
+          "role": "CEO & Gründerin",
+          "description": "Ehemalige Google AI-Forscherin mit über 15 Jahren Erfahrung in Marketing-Technologie und künstlicher Intelligenz."
+        },
+        "michaelChen": {
+          "name": "Michael Chen",
+          "role": "CTO",
+          "description": "Ex-Tesla-Ingenieur mit Spezialisierung auf maschinelles Lernen und skalierbare KI-Infrastruktur."
+        },
+        "emilyRodriguez": {
+          "name": "Emily Rodriguez",
+          "role": "Marketingleiterin",
+          "description": "Marketing-Strategin, die über 1000 Unternehmen zu durchschlagendem Wachstum verholfen hat."
+        },
+        "davidKim": {
+          "name": "David Kim",
+          "role": "Produktleiter",
+          "description": "Produktvisionär mit Expertise in Benutzererfahrung und KI-gesteuerter Automatisierung."
+        }
+      }
+    },
+    "journey": {
+      "title": "Unsere Reise",
+      "description": "Vom Startup zum Branchenführer - so sind wir gewachsen und haben uns entwickelt.",
+      "milestones": {
+        "2020": {
+          "title": "Unternehmen gegründet",
+          "description": "Gestartet mit der Vision, KI-Marketing-Tools zu demokratisieren"
+        },
+        "2021": {
+          "title": "Erstes KI-Produkt",
+          "description": "Unsere revolutionäre lokale SEO-Automatisierungsplattform gestartet"
+        },
+        "2022": {
+          "title": "10.000 Kunden",
+          "description": "Unseren ersten großen Meilenstein im Kundenwachstum erreicht"
+        },
+        "2023": {
+          "title": "Serie-A-Finanzierung",
+          "description": "15 Millionen Dollar gesichert, um KI-Forschung und -Entwicklung zu beschleunigen"
+        },
+        "2024": {
+          "title": "Globale Expansion",
+          "description": "Erweitert, um Unternehmen in über 50 Ländern weltweit zu bedienen"
+        }
+      }
+    },
+    "cta": {
+      "title": "Bereit, Teil unserer Erfolgsgeschichte zu werden?",
+      "description": "Entdecken Sie, wie AI Marketing Technology Ihr Unternehmen mit intelligenter Automatisierung und datengesteuerten Einblicken transformieren kann."
+    }
+  },
+  "contact": {
+    "badge": "Kontaktieren Sie uns",
+    "title": "Bereit,",
+    "titleHighlight": "zu transformieren",
+    "titleEnd": "Ihr Marketing?",
+    "description": "Lassen Sie uns besprechen, wie unsere KI-gestützten Lösungen Ihr Geschäftswachstum beschleunigen können. Starten Sie noch heute mit einer kostenlosen Beratung.",
+    "formTitle": "Starten Sie noch heute Ihre KI-Reise",
+    "form": {
+      "fullName": "Vollständiger Name",
+      "email": "E-Mail-Adresse",
+      "company": "Unternehmen",
+      "phone": "Telefonnummer",
+      "serviceOfInterest": "Interessanter Service",
+      "message": "Nachricht",
+      "messagePlaceholder": "Erzählen Sie uns von Ihren Marketingzielen und wie wir helfen können...",
+      "selectService": "Wählen Sie einen Service",
+      "submit": "Nachricht senden",
+      "sending": "Senden…",
+      "success": "Nachricht gesendet!",
+      "errorVerification": "Bitte schließen Sie die Sicherheitsüberprüfung ab.",
+      "errorSubmit": "Formular konnte nicht gesendet werden. Bitte versuchen Sie es erneut."
+    },
+    "services": [
+      "Allgemeine Anfrage",
+      "KI-Web-Chat",
+      "ConversationsAI",
+      "CampaignsPro",
+      "Local SEO Pro",
+      "RepMan",
+      "Social Marketing",
+      "Individuelle Lösung"
+    ],
+    "infoTitle": "Kontaktieren Sie unser Team",
+    "infoDescription": "Unsere KI-Marketing-Experten sind bereit, Ihr Unternehmen zu transformieren. Kontaktieren Sie uns über einen der folgenden Kanäle für sofortige Hilfe.",
+    "contactInfo": {
+      "email": {
+        "title": "E-Mail an uns",
+        "content": "contact@wigoh.ai",
+        "description": "Kontaktieren Sie uns per E-Mail"
+      },
+      "landline": {
+        "title": "Rufen Sie uns an",
+        "content": "044 461 87281",
+        "description": "Festnetz - Sprechen Sie mit unseren Experten"
+      },
+      "mobile": {
+        "title": "Mobil",
+        "content": "9677331991",
+        "description": "Mobil - Schnelle Hilfe"
+      },
+      "address": {
+        "title": "Besuchen Sie uns",
+        "content": "2/6, Rajagopal Street, Kadaperi, Tambaram West, 600045",
+        "description": "Unser Hauptsitz"
+      },
+      "hours": {
+        "title": "Geschäftszeiten",
+        "content": "24/7 Support",
+        "description": "Wir sind immer für Sie da"
+      }
+    },
+    "consultation": {
+      "title": "Vereinbaren Sie eine kostenlose Beratung",
+      "description": "Buchen Sie eine 30-minütige Strategiesitzung mit unseren KI-Marketing-Experten. Wir analysieren Ihr aktuelles Setup und zeigen Ihnen, wie Sie 300% ROI erzielen können.",
+      "cta": "Kostenlose Beratung buchen"
+    }
+  },
+  "footer": {
+    "company": {
+      "title": "Unternehmen",
+      "about": "Über uns",
+      "careers": "Karriere",
+      "contact": "Kontakt"
+    },
+    "quickLinks": {
+      "title": "Schnelllinks",
+      "products": "Unsere Produkte",
+      "services": "Dienstleistungen",
+      "pricing": "Preise"
+    },
+    "solutions": {
+      "title": "Unsere Lösungen",
+      "aiConversations": "KI-Konversationen",
+      "smartCrm": "Intelligentes CRM",
+      "localSeo": "Lokales SEO",
+      "reputationManagement": "Reputationsverwaltung",
+      "socialMarketing": "Social Marketing"
+    },
+    "features": {
+      "aiPowered": "KI-gestützte Lösungen",
+      "enterpriseSecurity": "Unternehmenssicherheit",
+      "globalReach": "Globale Reichweite"
+    },
+    "legal": {
+      "title": "Rechtliches",
+      "privacy": "Datenschutzrichtlinie",
+      "terms": "Nutzungsbedingungen",
+      "eula": "Lizenzvereinbarung",
+      "dataDeletion": "Datenlöschung"
+    },
+    "copyright": "Mit ❤️ für wachsende Unternehmen gemacht",
+    "helpDocs": "Hilfedokumentation",
+    "clientDashboard": "Kunden-Dashboard",
+    "rights": "Alle Rechte vorbehalten",
+    "description": "Fortschrittliche KI-gestützte Marketinglösungen für moderne Unternehmen"
+  },
+  "common": {
+    "loading": "Wird geladen...",
+    "error": "Ein Fehler ist aufgetreten",
+    "tryAgain": "Erneut versuchen",
+    "close": "Schließen",
+    "open": "Öffnen",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "sort": "Sortieren",
+    "viewAll": "Alle anzeigen",
+    "learnMore": "Mehr erfahren",
+    "readMore": "Weiterlesen",
+    "ai": "KI"
+  },
+  "metadata": {
+    "title": "AI Marketing Technology - Fortschrittliche KI-gestützte Marketinglösungen",
+    "description": "Transformieren Sie Ihr Unternehmen mit modernsten KI-Marketinglösungen. Von Konversations-KI bis hin zu lokalem SEO bieten wir umfassende digitale Marketing-Tools für moderne Unternehmen.",
+    "keywords": "KI-Marketing, Konversations-KI, lokales SEO, Reputationsverwaltung, Social Marketing, digitale Marketinglösungen"
+  }
+}

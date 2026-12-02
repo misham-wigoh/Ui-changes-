@@ -1,0 +1,13 @@
+<!-- app/icon.svg (Next app router) OR public/icon.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <style>
+    :root { --bg: #ffffff; --fg: #0ea5e9; }                /* light: white bg, cyan fg */
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0b1220; --fg: #22d3ee; }              /* dark: deep bg, brighter fg */
+    }
+  </style>
+  <!-- Rounded square canvas (minimal padding so it looks “bigger”) -->
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="var(--bg)"/>
+  <!-- Monogram mark: simple, bold geometry (example “A” triangle + bar) -->
+  <path d="M32 12 L50 52 H42 L38 44 H26 L22 52 H14 L32 12Z M28 36 H36 L32 28 28 36Z" fill="var(--fg)"/>
+</svg>
